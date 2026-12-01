@@ -20,7 +20,7 @@ import hashlib
 
 DB_HOST = "localhost"
 DB_USER = "root"
-DB_PASSWORD = "12345678"
+DB_PASSWORD = "0000000"
 DB_NAME = "gold_shopp"
 
 SHOP_NAME = "SUNAINA JEWELLERS"
@@ -104,7 +104,7 @@ def get_connection():
     return mysql.connector.connect(
         host="localhost",
         user="root",
-        password="12345678",
+        password="000000000",
         database="gold_shopp",
         auth_plugin="mysql_native_password"
     )
